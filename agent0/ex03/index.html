@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Newsroom — Front Page</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .editions-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .edition-label {
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: #888;
+            margin-bottom: 0.5rem;
+        }
+        @media (max-width: 768px) {
+            .editions-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">AI-Generated Press</p>
+            <h1 class="publication-name">The Newsroom</h1>
+            <p class="publication-tagline">Powered by prompts. Written by you.</p>
+        </div>
+    </header>
+
+    <div class="editions-grid">
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Breaking News</span>
+                <span class="article-date" id="article-date-serious"></span>
+            </div>
+            <p class="edition-label">Serious Edition</p>
+            <div class="article-body">
+                            <p>**Irbid Discovery Piscine Graduates Build AI‑Driven Newsroom Tools in One Week**</p>
+            <br>
+            <p>A cohort of 30 aspiring technologists completed the 42‑day Irbid Discovery Piscine in just seven days, mastering Python, data structures, and prompt engineering from zero. Without formal instructors, they relied on peer reviews and real‑time debugging sessions to turn raw code into functional AI‑assisted newsroom workflows. By week’s end the group had progressed from learning basic syntax to delivering automated tools ready for production.</p>
+            <br>
+            <p>The intensive sprint began with a crash‑course in Python fundamentals, followed by hands‑on challenges that forced participants to design and test data structures under tight deadlines. Daily “live debug” labs paired learners in rotating teams, turning errors into collaborative learning moments and accelerating skill acquisition.</p>
+            <br>
+            <p>Prompt engineering, a new discipline for most, was introduced through iterative prompt‑refinement workshops. Students crafted queries that guided large‑language models to generate headlines, summarize articles, and tag metadata, embedding the outputs into scripts that could ingest, process, and publish content automatically.</p>
+            <br>
+            <p>At the culmination of the week, each team presented a working prototype: a pipeline that scraped local news feeds, applied sentiment analysis, and produced ready‑to‑publish briefs. The prototypes were evaluated by peers, with scores determining the final ranking and highlighting the efficacy of the self‑directed, peer‑driven model.</p>
+            <br>
+            <p>“From typing ‘print (‘Hello World’)’ on day one to deploying a fully automated newsroom script by Friday, the experience proved that collaborative learning can replace traditional classrooms in tech education,” said mentor Lina Khalil, who oversaw the peer‑evaluation framework.</p>
+            </div>
+        </article>
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Satirical Section</span>
+                <span class="article-date" id="article-date-satirical"></span>
+            </div>
+            <p class="edition-label">Satirical Edition</p>
+            <div class="article-body">
+                            <p>**Students Endure 42‑Day Irbid Discovery Piscine, Somehow Produce Working AI Newsroom Scripts**</p>
+            <br>
+            <p>A group of eager novices gathered for a full week of self‑directed learning, convinced that Python could be mastered without actual teachers. The experiment hinged on peer grading and the occasional live debugging session, a formula that apparently yields at least functional code. By Friday, the cohort claimed to have shipped “practical” automated tools for an AI‑assisted newsroom.</p>
+            <br>
+            <p>During the so‑called Piscine, participants tackled Python basics, data structures, and the mysterious art of prompt engineering—all from zero knowledge. The curriculum, stripped of any traditional lecturing, forced them to rely on each other’s judgment, a method that some described as “intense collaboration” and others as “organized chaos.”</p>
+            <br>
+            <p>Live debugging sessions became the day’s main attraction, with students watching each other’s errors unfold in real time. These spectacles produced working scripts that, according to the organizers, qualified as the first AI‑assisted newsroom workflows the cohort could demonstrate.</p>
+            <br>
+            <p>When the week concluded, the cohort could recite basic syntax and, more impressively, ship tools that automate mundane newsroom tasks. The transition from novice to “practical” developer was swift, if somewhat bewildering to onlookers.</p>
+            <br>
+            <p>> “We went from not knowing what a loop was to deploying automated news scripts in seven days—clearly the future of education,” a participant remarked, deadpan.</p>
+            </div>
+        </article>
+
+    </div>
+
+    <footer class="site-footer">
+        <p>Agentic 0x0 &mdash; Hello, World! &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <script>
+        const opts = { weekday: "long", year: "numeric", month: "long", day: "numeric" };
+        const dateStr = new Date().toLocaleDateString("en-GB", opts);
+        document.getElementById("article-date-serious").textContent   = dateStr;
+        document.getElementById("article-date-satirical").textContent = dateStr;
+    </script>
+
+</body>
+</html>
